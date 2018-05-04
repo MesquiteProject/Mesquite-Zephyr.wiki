@@ -1,1 +1,1 @@
-New features and bug fixes in the development version
+[New features and bug fixes in the development verison](https://github.com/MesquiteProject/Mesquite-Zephyr/wiki/New-features-and-bug-fixes-in-the-development-version)
