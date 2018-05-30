@@ -4,4 +4,4 @@
 
 # Bug Fixes
 
-* None yet
+* Fixed reading in partition scheme files in IQ-TREE.
